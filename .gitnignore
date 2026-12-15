@@ -1,0 +1,30 @@
+# Jupyter Notebook checkpoints & auto-saves
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# VS Code & IDE local settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables & secrets
+.env
